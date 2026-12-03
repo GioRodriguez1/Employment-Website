@@ -7,6 +7,7 @@ import Coursework from '@/pages/Coursework'
 import Experience from '@/pages/Experience'
 import Home from '@/pages/Home'
 import NotFound from '@/pages/NotFound'
+import ProjectDetail from '@/pages/ProjectDetail'
 import Projects from '@/pages/Projects'
 import Skills from '@/pages/Skills'
 
@@ -19,6 +20,7 @@ const router = createBrowserRouter(
         { path: 'about', element: <About /> },
         { path: 'experience', element: <Experience /> },
         { path: 'projects', element: <Projects /> },
+        { path: 'projects/:slug', element: <ProjectDetail /> },
         { path: 'coursework', element: <Coursework /> },
         { path: 'skills', element: <Skills /> },
         { path: 'contact', element: <Contact /> },
