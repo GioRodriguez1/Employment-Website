@@ -8,4 +8,6 @@ export interface Certification {
   date?: string
   /** Optional verification/credential link. */
   url?: string
+  /** Skills the certification covers; matched by the Skills page. */
+  skills?: string[]
 }

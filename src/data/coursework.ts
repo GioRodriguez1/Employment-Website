@@ -183,7 +183,7 @@ export const courses: Course[] = [
       'Algorithm analysis',
       'Software design and testing',
     ],
-    technologies: ['Java', 'JUnit', 'Git', 'Linux'],
+    technologies: ['Java', 'JUnit', 'Git', 'Linux', 'Bash'],
     skills: [
       'Implementing advanced data structures',
       'Analyzing runtime complexity',
@@ -206,7 +206,7 @@ export const courses: Course[] = [
       'Interrupts and signals',
       'Compiling, linking, and loading',
     ],
-    technologies: ['C', 'Assembly'],
+    technologies: ['C', 'Assembly', 'Bash'],
     skills: [
       'Relating high-level code to assembly and machine structures',
       'Implementing a dynamic memory allocator',
