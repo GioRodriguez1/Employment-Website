@@ -21,7 +21,13 @@ export function ExperienceTimeline({ items }: { items: Experience[] }) {
       className="border-border relative space-y-8 border-l pl-6 sm:pl-10"
     >
       {items.map((job) => (
-        <m.li key={job.id} variants={entry} className="relative">
+        // id lets other pages link to a role, e.g. /experience#federal-industries.
+        <m.li
+          key={job.id}
+          id={job.id}
+          variants={entry}
+          className="relative scroll-mt-24"
+        >
           <span
             aria-hidden="true"
             className="bg-primary ring-background absolute top-7 -left-[calc(1.5rem+5px)] size-2.5 rounded-full ring-4 sm:-left-[calc(2.5rem+5px)]"

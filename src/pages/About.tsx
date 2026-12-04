@@ -96,7 +96,8 @@ export default function About() {
           </Card>
         </m.div>
 
-        <m.div variants={item}>
+        {/* id lets the Skills page link here: /about#certifications */}
+        <m.div variants={item} id="certifications" className="scroll-mt-24">
           <Card title="Certifications" icon={Award}>
             <ul className="divide-border divide-y">
               {certifications.map((cert) => (
