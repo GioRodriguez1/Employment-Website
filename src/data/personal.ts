@@ -5,7 +5,7 @@ import type { PersonalInfo } from '@/types/personal'
 export const personal: PersonalInfo = {
   name: 'Giovanny Rodriguez',
   headline: 'Computer Science Student @ University of Wisconsin–Madison',
-  focusAreas: ['Software Development', 'Cybersecurity', 'IT'],
+  focusAreas: ['Cybersecurity', 'Networking', 'IT'],
   summary:
     'Senior focused on cybersecurity, networking, and IT, with hands-on experience in cybersecurity risk management and IT operations. I also build software, from mobile apps to full-stack and AI-powered tools.',
   // Draft intro — edit freely; each string is one paragraph.
