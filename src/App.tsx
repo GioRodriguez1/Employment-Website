@@ -3,6 +3,7 @@ import { domAnimation, LazyMotion, MotionConfig } from 'motion/react'
 import { PageLayout } from '@/components/layout/PageLayout'
 import About from '@/pages/About'
 import Contact from '@/pages/Contact'
+import CourseDetail from '@/pages/CourseDetail'
 import Coursework from '@/pages/Coursework'
 import Experience from '@/pages/Experience'
 import Home from '@/pages/Home'
@@ -22,6 +23,7 @@ const router = createBrowserRouter(
         { path: 'projects', element: <Projects /> },
         { path: 'projects/:slug', element: <ProjectDetail /> },
         { path: 'coursework', element: <Coursework /> },
+        { path: 'coursework/:slug', element: <CourseDetail /> },
         { path: 'skills', element: <Skills /> },
         { path: 'contact', element: <Contact /> },
         { path: '*', element: <NotFound /> },
